@@ -10,6 +10,6 @@ export const PERSONAL_INFO: PersonalInfo = {
     github: 'https://github.com/yaswanthkumar7',
     linkedin: 'https://www.linkedin.com/in/yaswanth-kumar-chappa/',
     location: 'Hyderabad, India',
-    resume: 'https://drive.google.com/file/d/1FdNCoU4ZP2ixPECoP7BwgAu8rkgcIHP5/view?usp=drive_link'
+    resume: 'https://drive.google.com/file/d/1_iPqJPqOCiBxP3yqeFcCAWNmr7TRIJZK/view?usp=sharing'
   }
 };
